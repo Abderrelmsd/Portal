@@ -7,7 +7,7 @@ Use it so all your APIs report errors and versions the same way, and so clients 
 ## Install
 
 ```bash
-dotnet add package abderrelmsd.Portal
+dotnet add package Abderrelmsd.Portal
 ```
 
 ## Quick start
