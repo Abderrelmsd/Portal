@@ -4,6 +4,7 @@
     <PackageProjectUrl>https://github.com/Abderrelmsd/Portal</PackageProjectUrl>
     <PackageId>Portal</PackageId>
     <Description>Embedded API layer: version conventions, FluentValidation problem responses, standardized ProblemDetails errors and OpenAPI generation for outward-facing endpoints.</Description>
+    <PackageTags>dotnet;csharp;api;aspnet-core;openapi;problem-details;fluentvalidation</PackageTags>
     <RootNamespace>Portal</RootNamespace>
   </PropertyGroup>
   <ItemGroup>
