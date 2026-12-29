@@ -40,6 +40,7 @@ public static class ServiceCollectionExtensions
         foreach (var v in options.Versions)
             services.AddOpenApi($"v{v}", o =>
             {
+                o.OpenApiVersion = OpenApiSpecVersion.OpenApi3_1; // .NET 11 writes 3.2 by default, which many client generators cannot read yet
                 o.ShouldInclude = d => d.GroupName == $"v{v}";
                 o.AddDocumentTransformer((doc, ctx, ct) => PortalOpenApi.Document(doc, v, options));
                 o.AddOperationTransformer((op, ctx, ct) => PortalOpenApi.Operation(op, ctx, v, options));

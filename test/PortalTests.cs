@@ -292,6 +292,7 @@ public class OpenApiTests
 
         Assert.Equal(("Shop API", "1.0", "Orders and stuff."), ((string)v1["info"]!["title"]!, (string)v1["info"]!["version"]!, (string)v1["info"]!["description"]!));
         Assert.Equal("2.0", (string)v2["info"]!["version"]!);
+        Assert.StartsWith("3.1.", (string)v1["openapi"]!);
         var paths1 = ((JsonObject)v1["paths"]!).Select(p => p.Key).ToList();
         Assert.Contains("/v1/orders/{id}", paths1); Assert.Contains("/v1/orders", paths1);
         Assert.DoesNotContain(paths1, p => p.StartsWith("/v2"));                                       // documents are per version
