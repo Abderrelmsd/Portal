@@ -60,7 +60,7 @@ Every error is `application/problem+json` (RFC 9457):
 
 ## OpenAPI
 
-One document per version at `/openapi/v{n}.json` (optionally behind authorization), built on `Microsoft.AspNetCore.OpenApi`. Each has title, description and version info, a Bearer (JWT) security scheme, shared `ProblemDetails` and `ValidationProblemDetails` schemas, and the standard problem responses (400, 401, 403, 429, 500) added to every operation that does not declare them.
+One OpenAPI 3.1 document per version at `/openapi/v{n}.json` (optionally behind authorization), built on `Microsoft.AspNetCore.OpenApi`. Each has title, description and version info, a Bearer (JWT) security scheme, shared `ProblemDetails` and `ValidationProblemDetails` schemas, and the standard problem responses (400, 401, 403, 429, 500) added to every operation that does not declare them.
 
 ## Left out on purpose
 
