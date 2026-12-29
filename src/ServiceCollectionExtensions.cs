@@ -122,7 +122,7 @@ internal static class PortalOpenApi
             op.Responses[status] = new OpenApiResponse
             {
                 Description = description,
-                Content = new Dictionary<string, OpenApiMediaType> { ["application/problem+json"] = new OpenApiMediaType { Schema = new OpenApiSchemaReference(schema, doc) } },
+                Content = new Dictionary<string, IOpenApiMediaType> { ["application/problem+json"] = new OpenApiMediaType { Schema = new OpenApiSchemaReference(schema, doc) } },
             };
         }
         Problem("400", "The request is malformed or failed validation.", "ValidationProblemDetails");
